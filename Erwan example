@@ -1,0 +1,4 @@
+Number1 =3
+Number2 =4
+sum= Number1+Number2
+print ("sum is equal to ",sum)
